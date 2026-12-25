@@ -1,0 +1,18 @@
+{
+  "name": "mimiplay",
+  "version": "1.0.1",
+  "private": true,
+  "description": "MimiPlay（Mimi）— 专为 ASMR 打造的本地音频播放器：声优/标签分类、VTT/LRC 逐句字幕、左右耳平衡、睡眠定时。",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/units.test.cjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "test:windows": "node tests/test-windows-app.mjs",
+    "build:windows": "node scripts/build-windows.mjs",
+    "build:android": "node scripts/build-android.mjs",
+    "build": "node scripts/build-windows.mjs && node scripts/build-android.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1"
+  }
+}

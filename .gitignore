@@ -1,0 +1,18 @@
+node_modules/
+.npm-cache/
+# Built artifacts are distributed through GitHub Releases, not committed.
+dist/
+# Local toolchains, caches and logs. Small generator/download scripts under
+# tools/ are kept in source control.
+tools/*/
+tools/*.log
+tools/repository2-1.xml
+windows/bin/
+windows/obj/
+android/build/
+# Android signing material must never be published.
+android/keystore/
+*.jks
+*.keystore
+*.log
+*.part

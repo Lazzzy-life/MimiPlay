@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "MimiPlay · ASMR 助眠音频播放器",
+  "short_name": "Mimi",
+  "description": "MimiPlay（Mimi）— 专为 ASMR 打造的本地音频播放器：固定深色夜间界面、声优与标签分类、VTT / LRC 逐句字幕、左右耳平衡与睡眠定时。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "background_color": "#0a0614",
+  "theme_color": "#0a0614",
+  "orientation": "any",
+  "categories": ["music", "entertainment", "utilities"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "全部音频",
+      "short_name": "书架",
+      "description": "打开 Mimi 的本地 ASMR 音频书架",
+      "url": "./index.html",
+      "icons": [{ "src": "./icons/icon-96.png", "sizes": "96x96", "type": "image/png" }]
+    }
+  ]
+}
